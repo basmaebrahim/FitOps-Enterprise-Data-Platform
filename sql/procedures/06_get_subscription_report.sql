@@ -1,8 +1,7 @@
 -- =====================================================
 -- Stored Procedure: Get_Subscription_Report
 -- Description: Subscription analytics and revenue report
--- Author: Basma Ibrahim
--- Date: 2026-07-27
+
 -- =====================================================
 
 DELIMITER //
@@ -82,8 +81,7 @@ BEGIN
 END //
 
 DELIMITER ;
--- تقرير الاشتراكات بتاريخ النهاردة
+
 CALL Get_Subscription_Report(CURDATE());
 
--- تقرير الاشتراكات بتاريخ معين
 CALL Get_Subscription_Report('2026-07-27');

@@ -1,0 +1,21 @@
+issue_type,severity,incident_count,avg_resolution_days
+App Crash,Critical,1,
+App Crash,High,1,25.0
+App Crash,Low,2,29.0
+App Crash,Medium,1,
+Data Loss,High,1,
+Data Loss,Low,1,
+Data Loss,Medium,1,
+Login Issue,High,3,51.0
+Login Issue,Low,3,-2.0
+Login Issue,Medium,5,20.0
+Payment Failed,Critical,3,-9.0
+Payment Failed,High,1,
+Payment Failed,Low,2,27.0
+Payment Failed,Medium,2,42.0
+Performance Issue,Critical,2,13.0
+Performance Issue,High,1,45.0
+Performance Issue,Low,4,-1.0
+Performance Issue,Medium,2,
+Sync Error,Critical,4,0.0
+Sync Error,Medium,1,29.0

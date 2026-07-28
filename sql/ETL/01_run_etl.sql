@@ -1,8 +1,7 @@
 -- =====================================================
 -- ETL Pipeline: Run_ETL
 -- Description: Extract, Transform, Load data to OLAP
--- Author: Basma Ibrahim
--- Date: 2026-07-28
+
 -- =====================================================
 
 DELIMITER //

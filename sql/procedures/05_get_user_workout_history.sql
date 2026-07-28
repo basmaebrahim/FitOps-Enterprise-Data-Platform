@@ -1,8 +1,7 @@
 -- =====================================================
 -- Stored Procedure: Get_User_Workout_History
 -- Description: User workout history with performance analysis
--- Author: Basma Ibrahim
--- Date: 2026-07-27
+
 -- =====================================================
 
 DELIMITER //

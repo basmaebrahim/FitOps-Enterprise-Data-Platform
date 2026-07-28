@@ -2,8 +2,7 @@
 -- FitOps Enterprise Data Platform
 -- Schema: Workouts Table
 -- Description: Stores user workout activities
--- Author: Basma Ibrahim
--- Date: 2026-07-27
+
 -- =====================================================
 
 DROP TABLE IF EXISTS workouts;

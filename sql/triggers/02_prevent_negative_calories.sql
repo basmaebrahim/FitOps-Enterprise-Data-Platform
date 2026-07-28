@@ -1,8 +1,7 @@
 -- =====================================================
 -- Trigger: Prevent Negative Calories
 -- Description: Prevent inserting workouts with invalid calories
--- Author: Basma Ibrahim
--- Date: 2026-07-27
+
 -- =====================================================
 
 DROP TRIGGER IF EXISTS prevent_negative_calories;
@@ -33,22 +32,22 @@ BEGIN
 END //
 
 DELIMITER ;
--- 1. محاولة إدخال تمرين بـ calories سالب (هتفشل)
+-- 1. محاولة إدخال تمرين بـ calories سالب)
 INSERT INTO workouts (user_id, activity_type, duration_mins, calories_burned) 
 VALUES (1, 'Running', 30, -100);
 -- Error: Calories burned must be greater than zero!
 
--- 2. محاولة إدخال تمرين بـ duration صفر (هتفشل)
+-- 2. محاولة إدخال تمرين بـ duration صفر)
 INSERT INTO workouts (user_id, activity_type, duration_mins, calories_burned) 
 VALUES (1, 'Running', 0, 250);
 -- ❌ Error: Duration must be greater than zero!
 
--- 3. محاولة إدخال تمرين بـ distance سالب (هتفشل)
+-- 3. محاولة إدخال تمرين بـ distance zero
 INSERT INTO workouts (user_id, activity_type, duration_mins, calories_burned, distance_km) 
 VALUES (1, 'Running', 30, 250, -5);
 -- ❌ Error: Distance cannot be negative!
 
--- 4. إدخال تمرين صحيح (هينجح)
+-- 4)
 INSERT INTO workouts (user_id, activity_type, duration_mins, calories_burned, distance_km) 
 VALUES (1, 'Running', 30, 250, 5.2);
 -- ✅ Success!

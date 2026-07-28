@@ -1,8 +1,7 @@
 -- =====================================================
 -- FitOps Enterprise Data Platform
 -- Script: Mass Data Generation (100+ Users)
--- Author: Basma Ibrahim
--- Date: 2026-07-27
+
 -- Description: Generates 100+ users and related data
 -- =====================================================
 

@@ -1,8 +1,7 @@
 -- =====================================================
 -- Trigger: Validate User Email
 -- Description: Ensure email is valid before insert
--- Author: Basma Ibrahim
--- Date: 2026-07-27
+
 -- =====================================================
 
 DROP TRIGGER IF EXISTS validate_user_email;
@@ -21,12 +20,12 @@ BEGIN
 END //
 
 DELIMITER ;
--- 1. محاولة إدخال إيميل من غير @ (هتفشل)
+-- 1. محاولة إدخال إيميل من غير @ 
 INSERT INTO users (first_name, last_name, email, password_hash) 
 VALUES ('Invalid', 'Email', 'invalidemail.com', 'hashed');
 -- ❌ Error: Invalid email format!
 
--- 2. محاولة إدخال إيميل منغير . (هتفشل)
+-- 2. محاولة إدخال إيميل منغير . 
 INSERT INTO users (first_name, last_name, email, password_hash) 
 VALUES ('Invalid', 'Email', 'invalid@emailcom', 'hashed');
 -- ❌ Error: Invalid email format!

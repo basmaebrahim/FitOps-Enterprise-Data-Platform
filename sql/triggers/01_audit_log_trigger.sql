@@ -1,8 +1,7 @@
 -- =====================================================
 -- Trigger: Audit Users Table
 -- Description: Log all INSERT, UPDATE, DELETE operations on users table
--- Author: Basma Ibrahim
--- Date: 2026-07-27
+
 -- =====================================================
 
 -- 1. Drop old triggers if exist
@@ -101,19 +100,19 @@ BEGIN
 END //
 
 DELIMITER ;
--- 1. أضف مستخدم جديد
+-- 1. Add new user
 INSERT INTO users (first_name, last_name, email, password_hash) 
 VALUES ('Test', 'User', 'test@email.com', 'hashed_test');
 
--- 2. عدل بياناته
+-- 2.update data
 UPDATE users 
 SET subscription_type = 'Premium' 
 WHERE email = 'test@email.com';
 
--- 3. امسحه
+-- 3.  delete data 
 DELETE FROM users WHERE email = 'test@email.com';
 
--- 4. شوف الـ Audit Log
+-- 4. Audit Log
 SELECT * FROM audit_log 
 WHERE table_name = 'users' 
 ORDER BY changed_at DESC 

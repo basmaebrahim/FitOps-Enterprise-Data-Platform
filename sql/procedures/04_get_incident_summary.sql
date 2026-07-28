@@ -1,8 +1,7 @@
 -- =====================================================
 -- Stored Procedure: Get_Incident_Summary
 -- Description: Comprehensive incident summary report
--- Author: Basma Ibrahim
--- Date: 2026-07-27
+
 -- =====================================================
 
 DELIMITER //

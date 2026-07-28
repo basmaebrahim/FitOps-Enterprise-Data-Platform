@@ -1,8 +1,7 @@
 -- =====================================================
 -- Trigger: Auto Update Last Login
 -- Description: Automatically update last_login on user activity
--- Author: Basma Ibrahim
--- Date: 2026-07-27
+
 -- =====================================================
 
 DROP TRIGGER IF EXISTS auto_update_last_login;

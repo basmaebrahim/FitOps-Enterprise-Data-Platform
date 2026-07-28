@@ -1,11 +1,10 @@
--- 1. نمسح الجداول القديمة لو موجودة (عشان نبدأ من جديد)
+
 DROP TABLE IF EXISTS workouts_archive;
 DROP TABLE IF EXISTS device_logs_archive;
 DROP TABLE IF EXISTS payments_archive;
 DROP TABLE IF EXISTS audit_log_archive;
 DROP TABLE IF EXISTS archive_log;
 
--- 2. نعمل الجداول الجديدة
 CREATE TABLE workouts_archive LIKE workouts;
 CREATE TABLE device_logs_archive LIKE device_logs;
 CREATE TABLE payments_archive LIKE payments;
@@ -17,7 +16,7 @@ ALTER TABLE device_logs_archive ADD COLUMN archived_at DATETIME;
 ALTER TABLE payments_archive ADD COLUMN archived_at DATETIME;
 ALTER TABLE audit_log_archive ADD COLUMN archived_at DATETIME;
 
--- 4. نعمل جدول سجل الأرشفة
+-- 4. 
 CREATE TABLE archive_log (
     log_id INT AUTO_INCREMENT PRIMARY KEY,
     archive_date DATETIME DEFAULT CURRENT_TIMESTAMP,
@@ -27,5 +26,5 @@ CREATE TABLE archive_log (
     archived_by VARCHAR(100)
 );
 
--- 5. نتأكد من الجداول
+-- 5.
 SHOW TABLES LIKE '%archive%';

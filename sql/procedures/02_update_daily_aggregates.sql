@@ -1,8 +1,7 @@
 -- =====================================================
 -- Stored Procedure: Update_Daily_Aggregates
 -- Description: Calculate and store daily statistics
--- Author: Basma Ibrahim
--- Date: 2026-07-27
+
 -- =====================================================
 
 DELIMITER //
@@ -37,7 +36,7 @@ BEGIN
         ROUND(AVG(w.duration_mins), 2) AS avg_workout_duration,
         -- عدد الشكاوى
         COUNT(DISTINCT i.incident_id) AS total_incidents,
-        -- عدد الشكاوى المتحلة
+        --عدد الشكاوى المحلولة
         COUNT(DISTINCT CASE WHEN i.status IN ('Resolved', 'Closed') THEN i.incident_id END) AS resolved_incidents,
         -- عدد المدفوعات
         COUNT(p.payment_id) AS total_payments,
@@ -87,5 +86,3 @@ CALL Update_Daily_Aggregates(CURDATE());
 
 -- تحديث إحصائيات يوم معين
 CALL Update_Daily_Aggregates('2026-07-26');
-
--- تحديث إحصائيات شهر كامل (لو عملتيها كل يوم)

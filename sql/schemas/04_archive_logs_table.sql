@@ -1,4 +1,4 @@
--- جداول الأرشيف
+-- Archieve Tables
 CREATE TABLE IF NOT EXISTS workouts_archive LIKE workouts;
 CREATE TABLE IF NOT EXISTS device_logs_archive LIKE device_logs;
 CREATE TABLE IF NOT EXISTS payments_archive LIKE payments;
