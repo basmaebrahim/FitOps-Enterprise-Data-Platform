@@ -1,6 +1,7 @@
-بالانجلش
+
 🏋️ FitOps Enterprise Data Platform
-An enterprise-grade database project for a fitness application, designed and developed by Basma Ibrahim Mohamed
+An enterprise-grade database project for a fitness application, designed and developed 
+by Basma Ibrahim Mohamed
 Date: 2026-07-28
 
 📌 Overview
@@ -35,6 +36,9 @@ FitOps-Enterprise-Data-Platform/
 ├── docs/                      # Documentation
 ├── diagrams/                  # ERD (Entity Relationship Diagram)
 └── README.md                  # Project description
+
+
+
 📊 Tables
 Table	Description
 users	Core user account data
